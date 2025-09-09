@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "226935612570",
+    "project_id": "visitjordan-8718f",
+    "storage_bucket": "visitjordan-8718f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:226935612570:android:2eb79c2e7fe53fbb9b2b23",
+        "android_client_info": {
+          "package_name": "com.abdallah.firebaseperformanceexample"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCCFqwD6-JFj6kncEM8m8MYMSsR5cF5oPU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:226935612570:android:db4642f43dc9c8979b2b23",
+        "android_client_info": {
+          "package_name": "com.visit.jordan"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCCFqwD6-JFj6kncEM8m8MYMSsR5cF5oPU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
